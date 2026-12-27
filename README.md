@@ -61,7 +61,7 @@ Plan de aprendizaje de **Carlos** para llegar a nivel de analista de datos junio
 - **Online Retail (UCI):** ventas reales de una tienda en línea del Reino Unido, 541,909 filas, **sucias**. La cargo en PostgreSQL para el checkpoint de cierre. Fuente: https://archive.ics.uci.edu/dataset/352/online+retail
 
 ### 1.1 Filtrar y ordenar
-- [✅] `SELECT` de columnas específicas, alias con `AS`
+- [x] `SELECT` de columnas específicas, alias con `AS`
 - [ ] `WHERE` con `=`, `<>`, `>`, `<`, `AND`, `OR`
 - [ ] `IN`, `BETWEEN`, `LIKE`
 - [ ] `IS NULL` / `IS NOT NULL` (y por qué `= NULL` no funciona)
