@@ -65,7 +65,7 @@ Plan de aprendizaje de **Carlos** para llegar a nivel de analista de datos junio
 - [ ] `WHERE` con `=`, `<>`, `>`, `<`, `AND`, `OR`
 - [ ] `IN`, `BETWEEN`, `LIKE`
 - [ ] `IS NULL` / `IS NOT NULL` (y por qué `= NULL` no funciona)
-- [ ] `ORDER BY` y `LIMIT`
+- [x] `ORDER BY` y `LIMIT`
 - [ ] ✅ Ejercicio de cierre
 
 ### 1.2 Limpiar y transformar

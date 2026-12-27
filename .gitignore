@@ -2,3 +2,4 @@ a_datos/
 venv/
 *.csv
 .ipynb_checkpoints/
+datasets/
