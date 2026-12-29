@@ -62,9 +62,9 @@ Plan de aprendizaje de **Carlos** para llegar a nivel de analista de datos junio
 
 ### 1.1 Filtrar y ordenar
 - [x] `SELECT` de columnas específicas, alias con `AS`
-- [ ] `WHERE` con `=`, `<>`, `>`, `<`, `AND`, `OR`
-- [ ] `IN`, `BETWEEN`, `LIKE`
-- [ ] `IS NULL` / `IS NOT NULL` (y por qué `= NULL` no funciona)
+- [x] `WHERE` con `=`, `<>`, `>`, `<`, `AND`, `OR`
+- [x] `IN`, `BETWEEN`, `LIKE`
+- [x] `IS NULL` / `IS NOT NULL` (y por qué `= NULL` no funciona)
 - [x] `ORDER BY` y `LIMIT`
 - [ ] ✅ Ejercicio de cierre
 
