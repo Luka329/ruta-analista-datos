@@ -66,7 +66,7 @@ Plan de aprendizaje de **Carlos** para llegar a nivel de analista de datos junio
 - [x] `IN`, `BETWEEN`, `LIKE`
 - [x] `IS NULL` / `IS NOT NULL` (y por qué `= NULL` no funciona)
 - [x] `ORDER BY` y `LIMIT`
-- [ ] ✅ Ejercicio de cierre
+- [x] ✅ Ejercicio de cierre
 
 ### 1.2 Limpiar y transformar
 - [ ] Texto: `TRIM`, `UPPER`, `LOWER`, `INITCAP`, `REPLACE`
